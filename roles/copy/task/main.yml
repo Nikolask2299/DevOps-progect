@@ -1,0 +1,4 @@
+- name: Copy local files to remote server
+  copy:
+    src: ./
+    dest: /tmp/
